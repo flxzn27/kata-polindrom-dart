@@ -2,7 +2,7 @@
 
 Program sederhana ini dibuat untuk memenuhi studi kasus penerapan dasar pemrograman Dart, dengan contoh kasus pengecekan kata palindrom menggunakan pendekatan rekursif dan perulangan while loop.
 
-## 👤 Informasi Praktikan
+## Informasi Praktikan
 
 * **Nama:** Alfan Fauzan Ridlo
 * **NIM:** H1D023039
@@ -11,7 +11,7 @@ Program sederhana ini dibuat untuk memenuhi studi kasus penerapan dasar pemrogra
 
 ---
 
-## 🧠 Deskripsi Singkat Program
+## Deskripsi Singkat Program
 
 Program ini digunakan untuk mengecek apakah sebuah kata merupakan palindrom atau bukan.
 Palindrom adalah kata yang tetap sama jika dibaca dari depan maupun belakang, seperti contoh: *katak*, *malam*, *level*.
